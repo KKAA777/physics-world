@@ -1,0 +1,16 @@
+{
+  "name": "物理世界 · 初高中物理互动实验室",
+  "short_name": "物理世界",
+  "description": "人教版初中、高中物理知识点的互动实验与小游戏，离线可用。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c1a25",
+  "theme_color": "#e8590c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
